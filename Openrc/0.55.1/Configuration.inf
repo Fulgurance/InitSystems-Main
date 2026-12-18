@@ -1,0 +1,37 @@
+FILES
+    path: /etc/rc.conf
+    description: Service manager
+    format: assignment
+    entries:
+        keyword: rc_tty_number
+        description: Number of virtual terminals
+        type: integer
+        minimum: 1
+        maximum: 63
+
+        keyword: rc_parallel
+        description: Start services in parallel
+        type: enumeration
+        values:
+            YES
+            NO
+            yes
+            no
+
+        keyword: rc_logger
+        description: Record service startup messages
+        type: enumeration
+        values:
+            YES
+            NO
+            yes
+            no
+
+        keyword: rc_verbose
+        description: Show detailed service output
+        type: enumeration
+        values:
+            YES
+            NO
+            yes
+            no
