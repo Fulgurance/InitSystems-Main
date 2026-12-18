@@ -2,6 +2,10 @@ FILES
     path: /etc/rc.conf
     description: Service manager
     format: assignment
+    separator: =
+    comments:
+        #
+    quotation: double
     entries:
         keyword: rc_tty_number
         description: Number of virtual terminals
