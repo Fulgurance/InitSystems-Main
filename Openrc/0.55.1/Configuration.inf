@@ -35,3 +35,100 @@ FILES
             NO
             yes
             no
+
+        keyword: rc_interactive
+        description: Rc interactive
+        type: enumeration
+        values:
+            YES
+            NO
+            yes
+            no
+
+        keyword: rc_depend_strict
+        description: Rc depend strict
+        type: enumeration
+        values:
+            YES
+            NO
+            yes
+            no
+
+        keyword: rc_crashed_stop
+        description: Rc crashed stop
+        type: enumeration
+        values:
+            YES
+            NO
+            yes
+            no
+
+        keyword: rc_crashed_start
+        description: Rc crashed start
+        type: enumeration
+        values:
+            YES
+            NO
+            yes
+            no
+
+        keyword: rc_nocolor
+        description: Rc nocolor
+        type: enumeration
+        values:
+            YES
+            NO
+            yes
+            no
+
+        keyword: unicode
+        description: Unicode
+        type: enumeration
+        values:
+            YES
+            NO
+            yes
+            no
+
+        keyword: rc_cgroup_memory_use_hierarchy
+        description: Rc cgroup memory use hierarchy
+        type: enumeration
+        values:
+            YES
+            NO
+            yes
+            no
+
+        keyword: rc_log_path
+        description: Boot log location
+        type: path
+
+        keyword: rc_start_wait
+        description: Seconds to wait for a background service
+        type: integer
+        minimum: 0
+
+        keyword: rc_fuser_timeout
+        description: Timeout when checking open files
+        type: integer
+        minimum: 0
+
+        keyword: rc_default_runlevel
+        description: Runlevel selected at boot
+        type: string
+
+        keyword: rc_nostop
+        description: Services protected during shutdown
+        type: string
+
+        keyword: rc_cgroup_mode
+        description: Control group hierarchy
+        type: enumeration
+        values:
+            legacy
+            hybrid
+            unified
+
+        keyword: rc_ulimit
+        description: Resource limits for services
+        type: string
