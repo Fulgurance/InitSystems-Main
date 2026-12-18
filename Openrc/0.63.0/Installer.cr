@@ -26,7 +26,7 @@ class Target < ISM::Software
 
         runMesonCommand(arguments:      "install",
                         path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}"})
+                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
 
         inittabData = <<-CODE
         id:3:initdefault:
@@ -62,7 +62,7 @@ class Target < ISM::Software
         x:a:once:/usr/bin/startDM
 
         CODE
-        fileWriteData("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/inittab",inittabData)
+        fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}etc/inittab",inittabData)
     end
 
 end
