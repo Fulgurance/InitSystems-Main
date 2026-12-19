@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://github.com/OpenRC/openrc
 DEPENDENCIES
-        @SystemGroups-Main:Uucp>=0.1.0
-        @SecuritySoftwares-Main:Linux-Pam>=1.5.1
+    @SystemGroups-Main:Uucp>=0.1.0
+    @SecuritySoftwares-Main:Linux-Pam>=1.5.1
