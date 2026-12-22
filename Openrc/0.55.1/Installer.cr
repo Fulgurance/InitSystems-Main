@@ -11,22 +11,22 @@ class Target < ISM::Software
         runMesonCommand(arguments:  "setup --reconfigure                    \
                                     #{@buildDirectoryNames["MainBuild"]}    \
                                     -Dsysvinit=true",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     end
 
     def build
         super
 
         runMesonCommand(arguments:  "compile",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
 
     def prepareInstallation
         super
 
         runMesonCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
 
         inittabData = <<-CODE
         id:3:initdefault:
@@ -62,7 +62,7 @@ class Target < ISM::Software
         x:a:once:/usr/bin/startDM
 
         CODE
-        fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}etc/inittab",inittabData)
+        writeFile(path: "#{stagedPath}etc/inittab",data: inittabData)
     end
 
 end
